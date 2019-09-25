@@ -1,6 +1,6 @@
 # DieBieSlaveduino wiki 
 
 
-* [Software environment](#Software environment)  
+* [Software prerequisite](#Software prerequisite)  
 * [First power on](#First power on)  
 
