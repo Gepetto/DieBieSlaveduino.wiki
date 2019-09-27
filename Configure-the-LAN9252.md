@@ -29,6 +29,8 @@ As explained in the [easy configurator tutorial](https://www.youtube.com/watch?v
 8. It is possible you have to scan to reload the device or delete the master to do again the steps 1 to 4. 
 9. If all is right the RUN LED should light up, that aim the LAN9252 is in **operational mode**. Other way :  Double click on the ethercat master `Device1` -> click on the tab `Online`, now you can see the new name of your device and his state (OP). 
 
+![](https://github.com/Gepetto/DieBieSlaveduino/blob/master/photos/twincat_opmode.png)
+
 
 
 
