@@ -4,7 +4,10 @@
 You can power the board by the power connector (10-30V) or by USB. The POWER LED should light up.  
 
 ### Flash the stm32
-1. Connect the st-link V2 and power on the board   
+1. Connect the st-link V2 (molex 15134-0703) and power on the board
+
+![](https://github.com/Gepetto/DieBieSlaveduino/blob/master/photos/stlink.jpeg)
+   
 2. In the Arduino IDE do as if you would upload the program, an error appear saying no programmer is detected  
 3. Copy the path given by the compiler and paste it as this : `st-flash write /tmp/arduino_build_474198/myprog.bin 0x8000000`  
 
