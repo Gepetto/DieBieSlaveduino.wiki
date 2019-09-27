@@ -25,3 +25,10 @@ Simple Open EtherCAT Master Library [[SOEM | https://github.com/OpenEtherCATsoci
 ### Twincat
 Windows compatible only.  
 [[Twincat | https://www.beckhoff.com/twincat/]] permits to manage masters end slaves devices. 
+
+### ESI file generator
+
+The easiest : [Easy Configurator](https://www.bausano.net/en/hardware/ethercat-e-arduino/easycat.html)  
+Limited time license : [Ethercat sdk](https://rt-labs.com/ethercat/ethercat-sdk/)  
+Need a member login : [SSC tool](https://www.ethercat.org/en/products/54FA3235E29643BC805BDD807DF199DE.htm)  
+
