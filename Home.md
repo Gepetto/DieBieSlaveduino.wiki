@@ -6,6 +6,12 @@ Also you can find other details about the [BOM, electric scheme, Components plac
 
 * [Software prerequisite](Software-prerequisite)  
 * [First power on](First-power-on)  
-* [Configure the LAN9252](Configure-the-LAN9252)  
+  * Power connection
+  * Flash the stm32
+  * Test the LAN9252
+* [Configure the LAN9252](Configure-the-LAN9252) 
+  * Generate config files
+  * Twincat set up
+  * Flash and configure the LAN9252 with Twincat
 * [Validate the board](Validate-the-board)  
 
